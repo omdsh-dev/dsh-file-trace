@@ -87,7 +87,7 @@ dsh plugin --profile web add link:/path/to/dsh-file-trace
 
 | 插件版本 | DSH 版本 | 说明 |
 | --- | --- | --- |
-| `v0.4.9` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.3.0-rc.5（其间全线）` | 声明支持 dsh-v0.3.0-rc.1 ~ rc.5（2026-12-25 舰队在 rc.5 实机验证：自有六插件全部 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12 / Session 职责重拆 / 前端产物加载标准化均不触及本插件注入面） |
+| `v0.4.9` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.3.0-rc.5（其间全线）/ dsh-v0.4.0-alpha.2` | 声明支持 dsh-v0.3.0-rc.1 ~ rc.5 与 dsh-v0.4.0-alpha.2（2026-12-26 舰队在 alpha.2 实机验证：自有六插件全部 active 零适配；0.4.0 的 Agent / Cordis / Workspace / Forge / 输入触发器等迁移面均不触及本插件注入面） |
 | `v0.4.8` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.2.2-rc.4（其间全线）` | 声明支持 dsh-v0.2.2-rc.4（补登：该版本发版时已更新 compatibility.json，README 表未同步） |
 | `v0.4.7` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.2.2-rc.2（其间全线）` | 声明支持 dsh-v0.2.2-rc.2（补登：该版本发版时已更新 compatibility.json，README 表未同步） |
 | `v0.4.6` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.2.2-rc.1（其间全线）` | 声明支持 dsh-v0.2.2-rc.1（补登：该版本发版时已更新 compatibility.json，README 表未同步） |
